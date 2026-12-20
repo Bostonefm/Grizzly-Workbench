@@ -4,9 +4,9 @@ A free Windows desktop editor for gaming and server configuration. Your files, l
 
 ## Download
 
-**[Download Windows Setup — 0.1.0-alpha.3](https://github.com/Bostonefm/Grizzly-Workbench/releases/download/v0.1.0-alpha.3/Grizzly-Workbench-Setup-0.1.0-alpha.3-x64.exe)**
+**[Download Grizzly Workbench for Windows](https://grizzlygaming.dev/workbench)**
 
-[Windows x64 ZIP](https://github.com/Bostonefm/Grizzly-Workbench/releases/download/v0.1.0-alpha.3/Grizzly-Workbench-0.1.0-alpha.3-x64.zip) · [Release notes and checksums](https://github.com/Bostonefm/Grizzly-Workbench/releases/tag/v0.1.0-alpha.3)
+The download page lists the current Windows x64 installer, portable ZIP, release notes, and checksums. [Browse all GitHub releases](https://github.com/Bostonefm/Grizzly-Workbench/releases).
 
 Use Setup to install Workbench and enable future automatic installation. Existing ZIP users need to run Setup once. For the ZIP, extract the entire archive before launching `GrizzlyWorkbench.exe`.
 
@@ -24,13 +24,12 @@ Updates wait for **Install and restart**. Unsaved work blocks installation; norm
 - Side-by-side comparison with a second local file, last save, disk version or local snapshot.
 - Previewed, undoable JSON/JSONC punctuation repairs and missing final XML closing tags; saving remains explicit.
 - Located diagnostics for supported formats and selected game settings, original starter templates and local file history.
+- DayZ and other bundled game modules, plus Cities: Skylines II Playset Check and Asset Preflight in current builds. The download page links to the matching browser tools.
 
 Validation covers supported syntax and selected game rules. Real game/server behavior still requires testing. Workbench does not require a Nexus account, database connection or subscription, and does not upload your editing documents.
 
-## Alpha status
+## Windows previews
 
-Version 0.1.0-alpha.3 is an **unsigned development alpha**. Windows may show an unknown-publisher or reputation warning. The release includes SHA-256 checksums; these do not establish a trusted Windows publisher.
-
-Native Windows acceptance covered actual NSIS installation, invalid-checksum rejection, download retry, unsaved-work protection, update/restart and preservation of local files and settings.
+Check the release notes for each build's status and Windows signing information. Unsigned builds can display a Windows publisher or reputation warning.
 
 This repository hosts official release downloads and update metadata. Application source publication and licensing are separate decisions.
